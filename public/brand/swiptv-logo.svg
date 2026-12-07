@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="64" viewBox="0 0 230 64">
+  <g>
+  <rect width="64" height="64" rx="14" fill="#2b211d"/>
+  <path d="M17 17l16 15-16 15" fill="none" stroke="#2cc9b9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 17l16 15-16 15" fill="none" stroke="#e9c9a0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="76" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f7efe4">SW</text>
+  <rect x="126" y="16" width="84" height="32" rx="7" fill="#2cc9b9"/>
+  <text x="168" y="40" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#15100f">IPTV</text>
+</svg>
